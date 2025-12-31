@@ -1,0 +1,7 @@
+{
+  "name": "Copy of BrightSmile AI Concierge",
+  "description": "A sophisticated dental clinic management app featuring an AI chatbot for patient intake, dental image analysis with Gemini 3 Pro, and advanced image editing for smile visualization with Gemini 2.5 Flash Image.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
